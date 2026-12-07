@@ -1,5 +1,3 @@
-workflow-level:
-
 name: test-env
 on: push
 env:
